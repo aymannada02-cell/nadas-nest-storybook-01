@@ -3,7 +3,7 @@
 | date | format | book | hook formula | first line | status |
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-03 | Reel, 29.6s, voiceover, hands + book only | Leo & Teddy: Where Did Teddy Go? | #3 Nobody Tells You (direct-address variant), 77.8 STRONG | Your worried 4-year-old can't hear "calm down." | script + caption ready, not yet posted |
-| 2026-12-03 | Carousel, 9 slides (Thu Dec 10) | both books | Job B caption | Which book is for tonight? | copy ready, waiting for approval before building files, not yet posted |
+| 2026-12-03 | Carousel, 9 slides (Thu Dec 10) | both books | Job B caption | Which book is for tonight? | copy approved, 9 PNGs built in carousel-2026-12-10/, not yet posted |
 | 2026-12-03 | Reel, 29.1s (Fri Dec 11) | Leo & Teddy: Where Did Teddy Go? | #2 Negative Command, 83.2 STRONG | Stop fixing feelings. Name them, like Leo. | script + caption ready, not yet posted |
 | 2026-12-03 | Reel, 32.6s (Sun Dec 13) | Leo & Teddy: Where Did Teddy Go? | #10 If This, Then Watch, 81.4 STRONG | If your kid can't think, watch Leo. | script + caption ready, not yet posted |
 
