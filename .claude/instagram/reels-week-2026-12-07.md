@@ -9,7 +9,7 @@ published only after you approve the draft.
 | --- | --- | --- | --- | --- |
 | Tue Dec 8 | 8:30pm | Mom's calm-down trick | caption below | Mom's Calm-Down Trick for a Worried Kid #shorts |
 | Fri Dec 11 | 8:30pm | Name it, don't fix it | caption below | Stop Fixing Big Feelings. Name Them. #shorts |
-| Sun Dec 13 | 7:00pm | Calm first, then think | caption below | Lost Teddy? Calm First, Then Think #shorts |
+| Sun Dec 13 | 8:30pm | Calm first, then think | caption below | Lost Teddy? Calm First, Then Think #shorts |
 
 YouTube Shorts uses the same caption as the description. TikTok needs privacy,
 comments and the music confirmation each time: last time you chose everyone,

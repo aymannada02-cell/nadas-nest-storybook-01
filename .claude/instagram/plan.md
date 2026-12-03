@@ -1,4 +1,8 @@
-# Weekly plan · @nadasnest
+# Weekly plan · @nadasnest · Instagram, TikTok, YouTube Shorts
+
+Every REEL slot below goes out to all three at the same time (Reels, TikTok,
+Shorts), one vidIQ draft per account, published only after approval. Carousels and
+stories are Instagram only. Platform rules are in `voice.md`.
 
 ```
 WEEK OF DEC 7, 2026
