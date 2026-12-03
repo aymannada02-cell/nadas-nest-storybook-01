@@ -18,16 +18,16 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#2a1a0e}
   background:radial-gradient(ellipse at center,#f6d58d 0 38%,#e6a957 39% 52%,#3f6fc4 53% 60%,#f2c46e 61% 100%);opacity:.9}
 .glow{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(255,230,160,.9),rgba(255,230,160,0) 70%)}
 /* props */
-#pillow{position:absolute;left:40px;top:1180px;width:290px;height:220px}
-#book{position:absolute;left:300px;top:930px;width:360px;height:466px;transform-origin:50% 100%}
+#pillow{position:absolute;left:-25px;top:1150px;width:370px;filter:drop-shadow(0 12px 16px rgba(0,0,0,.3))}
+#book{position:absolute;left:345px;top:930px;width:360px;height:466px;transform-origin:50% 100%}
 #book .cover{position:absolute;inset:0;background:url(rainbow_cover.jpg) center/cover;border-radius:6px 14px 14px 6px;
   box-shadow:-14px 0 0 #e9dcc4 inset, 18px 24px 40px rgba(0,0,0,.45)}
 #book .pages{position:absolute;right:-18px;top:10px;bottom:4px;width:22px;border-radius:0 8px 8px 0;
   background:repeating-linear-gradient(90deg,#fffaf0 0 3px,#e8dcc6 3px 4px)}
-#teddy{position:absolute;left:435px;top:960px;width:330px;height:330px;transform-origin:30% 70%;
+#teddy{position:absolute;left:480px;top:960px;width:330px;height:330px;transform-origin:30% 70%;
   clip-path:inset(0 0 52px 0)}
 #teddy img{width:100%;height:100%}
-#toys{position:absolute;left:770px;top:1150px;width:220px;height:260px}
+#toys{position:absolute;left:800px;top:1060px;width:215px;filter:drop-shadow(0 12px 16px rgba(0,0,0,.3))}
 #toys span{position:absolute;font-size:96px;line-height:1;filter:drop-shadow(0 8px 10px rgba(0,0,0,.35))}
 .shadow{position:absolute;height:40px;border-radius:50%;background:rgba(40,20,5,.35);filter:blur(10px)}
 /* overlays */
@@ -60,26 +60,15 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#2a1a0e}
     <div class="shelf" id="shelfL"></div><div class="shelf" id="shelfR"></div>
     <div id="floor"></div><div id="rug"></div>
     <div class="shadow" style="left:50px;top:1375px;width:280px"></div>
-    <div class="shadow" style="left:300px;top:1378px;width:420px"></div>
-    <div class="shadow" style="left:770px;top:1378px;width:220px"></div>
-    <svg id="pillow" viewBox="0 0 290 220">
-      <defs><radialGradient id="pg" cx="45%" cy="40%" r="70%"><stop offset="0" stop-color="#ffe9a3"/><stop offset=".6" stop-color="#f7c948"/><stop offset="1" stop-color="#d99a1c"/></radialGradient></defs>
-      <path d="M20 60 Q10 20 50 18 Q145 2 240 18 Q282 22 272 62 Q262 110 272 158 Q282 200 240 204 Q145 218 50 204 Q8 200 18 158 Q28 110 20 60Z" fill="url(#pg)" stroke="#c98a12" stroke-width="4"/>
-      <circle cx="145" cy="110" r="10" fill="#d99a1c"/>
-      <path d="M60 50 Q145 75 230 50 M60 172 Q145 148 230 172" stroke="#e3ab2c" stroke-width="4" fill="none" opacity=".7"/>
-    </svg>
+    <div class="shadow" style="left:345px;top:1378px;width:420px"></div>
+    <div class="shadow" style="left:800px;top:1378px;width:200px"></div>
+    <img id="pillow" src="cozy_real.png">
     <div id="teddy"><img src="teddy_head.png"></div>
     <div id="book"><div class="pages"></div><div class="cover"></div></div>
-    <div id="toys">
-      <span style="left:0;top:110px">🚂</span>
-      <span style="left:105px;top:105px">🧩</span>
-      <span style="left:45px;top:20px">🪀</span>
-      <span style="left:120px;top:0">🎈</span>
-      <span style="left:60px;top:150px;font-size:80px">🧱</span>
-    </div>
-    <div class="tag" id="tBook" style="left:350px;top:850px">🔵 Book</div>
-    <div class="tag" id="tPillow" style="left:55px;top:1090px">🟡 Pillow</div>
-    <div class="tag" id="tToys" style="left:770px;top:1060px">🟢 Toys</div>
+    <img id="toys" src="toybox_real.png">
+    <div class="tag" id="tBook" style="left:395px;top:850px">🔵 Book</div>
+    <div class="tag" id="tPillow" style="left:30px;top:1050px">🟡 Pillow</div>
+    <div class="tag" id="tToys" style="left:805px;top:975px">🟢 Toys</div>
   </div>
   <div id="dim"></div>
   <div id="brand">NADA'S NEST · LEO &amp; TEDDY</div>

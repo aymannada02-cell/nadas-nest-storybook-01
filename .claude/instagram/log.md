@@ -250,7 +250,7 @@ Where is Teddy? Comment your answer:
 
 ### Video (built 2026-12-03)
 - File: `reel-find-teddy/find-teddy-reel.mp4`, 1080x1920, 30fps, 24.5s, H.264 + AAC. Cover frame: `reel-find-teddy/cover.jpg`.
-- Built from the book art only (Leo and Teddy cut out of the *Where Did Teddy Go?* cover, *The Secret of the Rainbow Nest* as the big book). No faces of real people, no AI-generated art.
+- Built from the book art only: Leo and Teddy cut out of the *Where Did Teddy Go?* cover, *The Secret of the Rainbow Nest* as the big book, the cozy-corner cushion (page 20) and the toy box (page 9) cut from the "Leo and the Lost Teddy Bear" pages in Canva. No AI-generated art. The page cutouts come from 393px Canva previews; export pages 9 and 20 at full size to sharpen them.
 - Teddy hides behind the book: only the blue bow and a sliver of fur show. The answer is never revealed in the video.
 - Text on screen, no voiceover. Audio is a soft music-box pad, ticks on the 5-to-1 countdown and a chime. Swap in a trending sound in the app at low volume if you like.
 - Re-render: `node src/frames.js <dir> 30 24.5` from `src/scene.html`, then ffmpeg (see commit).
