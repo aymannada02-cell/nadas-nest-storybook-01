@@ -6,6 +6,7 @@
 | 2026-12-03 | Carousel, 9 slides (Thu Dec 10) | both books | Job B caption | Which book is for tonight? | posted 2026-12-03 via vidIQ: Instagram https://www.instagram.com/p/DgfPoXsFp6d/ · TikTok delivered (Nada’s Nest | Kids Stories), check it is public |
 | 2026-12-03 | Reel, 29.1s (Fri Dec 11) | Leo & Teddy: Where Did Teddy Go? | #2 Negative Command, 83.2 STRONG | Stop fixing feelings. Name them, like Leo. | script + caption ready, not yet posted |
 | 2026-12-03 | Reel, 32.6s (Sun Dec 13) | Leo & Teddy: Where Did Teddy Go? | #10 If This, Then Watch, 81.4 STRONG | If your kid can't think, watch Leo. | script + caption ready, not yet posted |
+| 2026-12-03 | Reel, ~24s (reach / new audience) | Leo & Teddy (new scene: magic toy room) | #1-style question hook, 80.8 STRONG | Can you find Teddy before Leo does? | script + caption ready, needs video, not yet posted |
 
 ---
 
@@ -193,4 +194,56 @@ It works for lost toys and lost shoes, and it's a good one to practise at bedtim
 Save this for the next lost teddy.
 
 #bigfeelings #kidsbooks #bedtimestories
+```
+
+---
+
+## Reach Reel · Can you find Teddy?
+
+Goal: reach people who don't follow the account, get kids to rewatch, get parents to comment.
+
+### Script (voiceover, playful but soft, ~140 wpm)
+
+```
+Can you find Teddy before Leo does?
+Leo's looking everywhere.
+Teddy's hiding somewhere in this room.
+Look closely. Something blue is peeking out.
+Five. Four. Three.
+Two. One.
+Did you spot him?
+Book, pillow, or toys? Tell us below.
+Watch again, and find Teddy before Leo does.
+```
+
+### On-screen cards
+
+| time | card | shot |
+| --- | --- | --- |
+| 0:00 | CAN YOU FIND TEDDY? 👀 | the magic toy room, camera already moving |
+| 0:03 | LEO'S LOOKING EVERYWHERE | Leo searching, toys and a big book in frame |
+| 0:07 | LOOK CLOSELY | slow push toward the big book, a sliver of Teddy's blue bow behind it |
+| 0:10 | 5 · 4 · 3 · 2 · 1 | big countdown numbers, one per second |
+| 0:15 | BOOK? PILLOW? TOYS? | three options with the blue, yellow and green dots |
+| 0:19 | WATCH AGAIN 🔁 | back to the wide shot of the room |
+
+**The answer:** behind the book (the blue bow). Don't reveal it in the video or caption. Pin a comment with the answer after 24 hours, and reply to commenters until then. That drives replays and comments.
+
+**No price and no buy ask in this reel** (as you asked): the goal is reach, replays and new followers.
+
+### Caption
+
+```
+Oh no, Teddy is missing! 🧸 Leo needs your help.
+
+Look carefully, because Teddy is hiding somewhere in this room. Can you find Teddy before the countdown ends?
+
+A little challenge for our little detectives, from the Leo & Teddy kids stories at Nada's Nest.
+
+Where is Teddy? Comment your answer:
+🔵 Behind the book
+🟡 Under the pillow
+🟢 Behind the toys
+
+#NadasNest #LeoAndTeddy #KidsChallenge #KidsStories #FamilyFun
 ```
