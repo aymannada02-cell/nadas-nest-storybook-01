@@ -65,7 +65,11 @@ Covers: the orange-gold and blue from the books.
 ## 5. The link
 
 One door, not a menu. Point it at one page that shows both books, with a clear
-Amazon button and a shop button. {{link}}
+Amazon button and a shop button.
+
+**Current bio link:** the Amazon author page, https://www.amazon.com/stores/author/B0HKZ8W2F2
+It's already one door, and it shows every book in the series, so it fits the bio. Keep `utm_source=ig` on it so Amazon attribution shows the traffic came from Instagram.
+Once the online shop has a page with both books, decide which one goes in the bio. Don't add a second link.
 
 ## 6. Grid covers
 
