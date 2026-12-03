@@ -7,9 +7,9 @@ MON  stories + engage only  (20 min, list below)
 TUE  8:30pm ET  REEL      TEACH    #3  Nobody Tells You  - Mom's calm-down trick (already scripted, in log.md)
 WED  stories only + engage  (poll follow-up on Tuesday's question)
 THU  8:30pm ET  CAROUSEL  OFFER    Job B caption        - "Which Leo & Teddy book is for tonight?" worry vs friendship
-FRI  8:30pm ET  REEL      OPINION  #20 Permission        - you don't need to fix a big feeling before bed
+FRI  8:30pm ET  REEL      OPINION  #2  Negative Command  - "Stop fixing feelings. Name them, like Leo."
 SAT  stories only
-SUN  7:00pm ET  REEL      STORY    #21 Mid-Sentence      - "...and that's when Leo remembered the bakery."
+SUN  7:00pm ET  REEL      STORY    #10 If This, Then Watch - "If your kid can't think, watch Leo."
 
 STORIES  every day, 3 to 5 frames, hands and pages only. Poll Wed, question box Sat.
 
@@ -39,22 +39,23 @@ with a soft English voiceover or text on screen. No faces, no children.
   line about its story}} · last slide "Both are in our bio".
 - **Needs from you:** a sentence about what happens in *The Secret of the Rainbow
   Nest*. The plan doesn't make up a plot.
-- Run `/ig-carousel` to build it.
+- Copy and caption are in `log.md`. Files get built after you approve the copy.
 
-### FRI · REEL · OPINION · #20 Permission
+### FRI · REEL · OPINION · #2 Negative Command (scored higher than #20)
 - **Angle:** position 1 and 4 from `voice.md`. "You don't need to fix a big feeling
   before bed. You need to name it." A hand turns to the worry-balloon page,
   then the page where Leo names what he feels.
 - **Why it can lose followers:** it pushes back on "just get them to sleep", which
   plenty of tired parents want to hear.
-- Run `/ig-reel` with this angle.
+- Script, cards and caption are in `log.md`.
 
-### SUN · REEL · STORY · #21 Mid-Sentence Start
+### SUN · REEL · STORY · #10 If This, Then Watch (#21 scored under 50)
 - **Angle:** a scene from *Where Did Teddy Go?* that costs something. Leo
   retraces his steps: the sunny park, the sweet bakery, the cozy library. Open
   mid-sentence on the turn: "...and that's when Leo remembered the bakery."
 - **Different from Tuesday:** Tuesday teaches the trick, Sunday tells the story.
   Same book, different job.
+- Script, cards and caption are in `log.md`.
 - Sunday at 7pm because it's the slowest bedtime of the week for many families.
 
 ### Why there's no PROOF post this week

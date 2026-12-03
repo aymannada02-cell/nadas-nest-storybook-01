@@ -3,6 +3,9 @@
 | date | format | book | hook formula | first line | status |
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-03 | Reel, 29.6s, voiceover, hands + book only | Leo & Teddy: Where Did Teddy Go? | #3 Nobody Tells You (direct-address variant), 77.8 STRONG | Your worried 4-year-old can't hear "calm down." | script + caption ready, not yet posted |
+| 2026-12-03 | Carousel, 9 slides (Thu Dec 10) | both books | Job B caption | Which book is for tonight? | copy ready, slide 7 needs Rainbow Nest plot line, not yet posted |
+| 2026-12-03 | Reel, 29.1s (Fri Dec 11) | Leo & Teddy: Where Did Teddy Go? | #2 Negative Command, 83.2 STRONG | Stop fixing feelings. Name them, like Leo. | script + caption ready, not yet posted |
+| 2026-12-03 | Reel, 32.6s (Sun Dec 13) | Leo & Teddy: Where Did Teddy Go? | #10 If This, Then Watch, 81.4 STRONG | If your kid can't think, watch Leo. | script + caption ready, not yet posted |
 
 ---
 
@@ -53,6 +56,141 @@ Try it tonight. Make it part of your bedtime routine, right before the story. Bi
 The book is for ages 3 to 8, and you'll find it through our bio.
 
 So, where does worry sit in your kid: tummy, chest or throat?
+
+#bigfeelings #kidsbooks #bedtimestories
+```
+
+---
+
+## 2026-12-10 (Thu) · Carousel · Which book is for tonight?
+
+Job B: the caption carries the hook, because the cover used its six words.
+
+### Slides (1080x1350, @nadasnest small in the bottom corner, slide numbers)
+
+| # | role | headline | under it |
+| --- | --- | --- | --- |
+| 1/9 | COVER | WHICH BOOK IS FOR TONIGHT? | Two Leo & Teddy stories, for two kinds of night. |
+| 2/9 | STAKE | THE RIGHT STORY OPENS THE TALK | The one your kid can't start alone. |
+| 3/9 | | WORRY NIGHTS | *Where Did Teddy Go?* Teddy goes missing, and Leo learns Mom's calm-down trick. |
+| 4/9 | | THE WORRY-BALLOON | A big gray balloon in Leo's tummy. A picture of worry your kid can point to. |
+| 5/9 | | A TRICK TO KEEP | Smell the flower. Blow out the candle. Plus an activity page to practise it. |
+| 6/9 | | FRIENDSHIP NIGHTS | *The Secret of the Rainbow Nest*. For kindness and feeling close to someone. |
+| 7/9 | | INSIDE THE RAINBOW NEST | {{one sentence about the story, plus a spread from the book}} |
+| 8/9 | RECAP | TONIGHT'S PICK | Worried? *Where Did Teddy Go?* Thinking about a friend? *The Secret of the Rainbow Nest*. Ages 3 to 8. |
+| 9/9 | CTA | BOTH BOOKS, ONE LINK | Find them at the link in our bio. |
+
+**Alt text (cover):** Two illustrated picture book covers from the Leo & Teddy series side by side under the words "Which book is for tonight?"
+
+### Caption
+
+```
+Some nights it's a worry. Some nights it's about a friend. Here's which Leo & Teddy book to grab.
+
+Where Did Teddy Go? is for worry nights. Teddy goes missing, a gray worry-balloon fills Leo's tummy, and Mom's calm-down trick helps him think again. There's an activity page at the back to practise it.
+
+The Secret of the Rainbow Nest is for friendship nights. It's about kindness and feeling close to someone.
+
+Both are picture books for ages 3 to 8, and both work as bedtime stories for big feelings. They open a conversation instead of ending one.
+
+Swipe to the last slide for the quick version. Both books are at the link in our bio.
+
+#kidsbooks #bigfeelings #bedtimestories
+```
+
+---
+
+## 2026-12-11 (Fri) · Reel · Name it, don't fix it
+
+### Script (voiceover, ~140 wpm)
+
+```
+Stop fixing feelings. Name them, like Leo.
+A feeling with no name just feels huge.
+Leo's worry has a name. The worry-balloon.
+Big and gray, right in his tummy.
+Now he can point at it.
+Now Mom can ask about it.
+Try it tonight: "How big is your worry-balloon?"
+A 4-year-old can answer that.
+Tell us what your kid calls their big feelings.
+Name them. Don't fix them.
+```
+
+### On-screen cards
+
+| time | card | shot |
+| --- | --- | --- |
+| 0:00 | STOP FIXING. NAME IT. | hand already turning to the worry-balloon page |
+| 0:03 | NO NAME = HUGE | close on the gray balloon |
+| 0:06 | THE WORRY-BALLOON | finger traces the balloon |
+| 0:12 | NOW HE CAN POINT | page with Leo and Mom |
+| 0:17 | "HOW BIG IS YOUR BALLOON?" | book open on a bed, night lamp |
+| 0:23 | WHAT DOES YOURS CALL IT? | book closes |
+
+### Caption
+
+```
+Big feelings get smaller once they have a name. Leo's worry is a gray balloon in his tummy 🌙
+
+In Leo & Teddy: Where Did Teddy Go?, the feeling gets a shape. Once Leo can point at it, Mom can ask about it.
+
+That's the whole idea. You don't have to make the feeling go away before bed, which is a relief on the nights you're tired too. Name it together. The bedtime routine turns into a real talk, and that's gentle parenting without a script.
+
+A question a 4-year-old can actually answer: "How big is your worry-balloon tonight?"
+
+So tell us: what does your kid call their big feelings?
+
+#bigfeelings #gentleparenting #kidsbooks
+```
+
+---
+
+## 2026-12-13 (Sun) · Reel · Calm first, then think
+
+### Script (voiceover, ~140 wpm)
+
+```
+If your kid can't think, watch Leo.
+Teddy's gone. The worry-balloon fills his tummy.
+Leo can't think where to look.
+So first, Mom's calm-down trick.
+Smell the flower. Blow out the candle.
+Now Leo can think.
+Where was Teddy today? Leo tries 3 places.
+First, the sunny park with Teddy.
+Then Leo checks the sweet bakery.
+And the cozy library, one step at a time.
+Save this for the next lost teddy.
+Calm first. Then think.
+```
+
+### On-screen cards
+
+| time | card | shot |
+| --- | --- | --- |
+| 0:00 | CAN'T THINK? WATCH LEO | hand already turning to the missing-Teddy page |
+| 0:03 | TEDDY'S GONE | the worry-balloon spread |
+| 0:08 | CALM FIRST | Mom's calm-down trick page |
+| 0:10 | SMELL. BLOW. | flower, then candle |
+| 0:15 | 3 PLACES | page turn |
+| 0:18 | THE PARK | sunny park spread |
+| 0:21 | THE BAKERY | bakery spread |
+| 0:24 | THE LIBRARY | library spread |
+| 0:28 | SAVE FOR THE NEXT LOST TEDDY | book closes |
+
+### Caption
+
+```
+When a worried kid loses something, they can't think where to look. Calm comes first.
+
+In Leo & Teddy: Where Did Teddy Go?, Leo loses his best friend and the worry-balloon takes over. Mom's calm-down trick for big feelings comes first: smell the flower, blow out the candle.
+
+Then Leo retraces his steps. The sunny park. The sweet bakery. The cozy library. One place at a time.
+
+It works for lost toys and lost shoes, and it's a good one to practise at bedtime when nothing is lost at all.
+
+Save this for the next lost teddy.
 
 #bigfeelings #kidsbooks #bedtimestories
 ```
