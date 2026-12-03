@@ -6,7 +6,7 @@
 | 2026-12-03 | Carousel, 9 slides (Thu Dec 10) | both books | Job B caption | Which book is for tonight? | posted 2026-12-03 via vidIQ: Instagram https://www.instagram.com/p/DgfPoXsFp6d/ · TikTok delivered (Nada’s Nest | Kids Stories), check it is public |
 | 2026-12-03 | Reel, 29.1s (Fri Dec 11) | Leo & Teddy: Where Did Teddy Go? | #2 Negative Command, 83.2 STRONG | Stop fixing feelings. Name them, like Leo. | script + caption ready, not yet posted |
 | 2026-12-03 | Reel, 32.6s (Sun Dec 13) | Leo & Teddy: Where Did Teddy Go? | #10 If This, Then Watch, 81.4 STRONG | If your kid can't think, watch Leo. | script + caption ready, not yet posted |
-| 2026-12-03 | Reel, ~24s (reach / new audience) | Leo & Teddy (new scene: magic toy room) | #1-style question hook, 80.8 STRONG | Can you find Teddy before Leo does? | video built (reel-find-teddy/find-teddy-reel.mp4), not yet posted |
+| 2026-12-03 | Reel, ~24s (reach / new audience) | Leo & Teddy (new scene: magic toy room) | #1-style question hook, 80.8 STRONG | Can you find Teddy before Leo does? | posted 2026-12-03: YouTube https://www.youtube.com/watch?v=aFeb0RCjNdw (private), TikTok https://www.tiktok.com/@leo_teddy_world/video/7715096249547918613, Instagram processing |
 
 ---
 
