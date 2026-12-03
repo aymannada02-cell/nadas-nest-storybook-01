@@ -6,7 +6,7 @@
 | 2026-12-03 | Carousel, 9 slides (Thu Dec 10) | both books | Job B caption | Which book is for tonight? | posted 2026-12-03 via vidIQ: Instagram https://www.instagram.com/p/DgfPoXsFp6d/ · TikTok delivered (Nada’s Nest | Kids Stories), check it is public |
 | 2026-12-03 | Reel, 29.1s (Fri Dec 11) | Leo & Teddy: Where Did Teddy Go? | #2 Negative Command, 83.2 STRONG | Stop fixing feelings. Name them, like Leo. | script + caption ready, not yet posted |
 | 2026-12-03 | Reel, 32.6s (Sun Dec 13) | Leo & Teddy: Where Did Teddy Go? | #10 If This, Then Watch, 81.4 STRONG | If your kid can't think, watch Leo. | script + caption ready, not yet posted |
-| 2026-12-03 | Reel, ~24s (reach / new audience) | Leo & Teddy (new scene: magic toy room) | #1-style question hook, 80.8 STRONG | Can you find Teddy before Leo does? | script + caption ready, needs video, not yet posted |
+| 2026-12-03 | Reel, ~24s (reach / new audience) | Leo & Teddy (new scene: magic toy room) | #1-style question hook, 80.8 STRONG | Can you find Teddy before Leo does? | video built (reel-find-teddy/find-teddy-reel.mp4), not yet posted |
 
 ---
 
@@ -247,3 +247,10 @@ Where is Teddy? Comment your answer:
 
 #NadasNest #LeoAndTeddy #KidsChallenge #KidsStories #FamilyFun
 ```
+
+### Video (built 2026-12-03)
+- File: `reel-find-teddy/find-teddy-reel.mp4`, 1080x1920, 30fps, 24.5s, H.264 + AAC. Cover frame: `reel-find-teddy/cover.jpg`.
+- Built from the book art only (Leo and Teddy cut out of the *Where Did Teddy Go?* cover, *The Secret of the Rainbow Nest* as the big book). No faces of real people, no AI-generated art.
+- Teddy hides behind the book: only the blue bow and a sliver of fur show. The answer is never revealed in the video.
+- Text on screen, no voiceover. Audio is a soft music-box pad, ticks on the 5-to-1 countdown and a chime. Swap in a trending sound in the app at low volume if you like.
+- Re-render: `node src/frames.js <dir> 30 24.5` from `src/scene.html`, then ffmpeg (see commit).

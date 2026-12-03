@@ -1,0 +1,144 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#2a1a0e}
+#stage{position:absolute;inset:0;overflow:hidden;font-family:"Inter Display",Inter,"Noto Color Emoji",sans-serif}
+#world{position:absolute;inset:0;transform-origin:50% 62%}
+#bg{position:absolute;inset:-80px;background:radial-gradient(ellipse 420px 520px at 50% 34%,#fff4cf 0,#ffd98a 35%,rgba(255,200,120,0) 70%),linear-gradient(#f2c48a,#d99a5a 60%,#b9773f)}
+#win{position:absolute;left:330px;top:250px;width:420px;height:560px;border-radius:200px 200px 10px 10px;background:linear-gradient(#e8f6ff,#fff3c9);box-shadow:0 0 120px 40px rgba(255,236,170,.75);border:16px solid #f7e2bd}
+#win:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent 48%,#f7e2bd 48% 52%,transparent 52%),linear-gradient(transparent 55%,#f7e2bd 55% 58%,transparent 58%)}
+.shelf{position:absolute;top:560px;height:700px;width:225px;background-size:cover;border-radius:0 0 18px 18px;box-shadow:0 20px 40px rgba(0,0,0,.35)}
+#shelfL{left:0;background-image:url(shelf_l.png)}
+#shelfR{right:0;background-image:url(shelf_r.png)}
+#floor{position:absolute;left:0;right:0;top:1250px;bottom:0;
+  background:repeating-linear-gradient(90deg,#b77a45 0 150px,#a96d3b 150px 152px),linear-gradient(#c88a52,#8a5530);
+  background-blend-mode:multiply}
+#rug{position:absolute;left:60px;right:60px;top:1330px;height:230px;border-radius:50%;
+  background:radial-gradient(ellipse at center,#f6d58d 0 38%,#e6a957 39% 52%,#3f6fc4 53% 60%,#f2c46e 61% 100%);opacity:.9}
+.glow{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(255,230,160,.9),rgba(255,230,160,0) 70%)}
+/* props */
+#pillow{position:absolute;left:40px;top:1180px;width:290px;height:220px}
+#book{position:absolute;left:300px;top:930px;width:360px;height:466px;transform-origin:50% 100%}
+#book .cover{position:absolute;inset:0;background:url(rainbow_cover.jpg) center/cover;border-radius:6px 14px 14px 6px;
+  box-shadow:-14px 0 0 #e9dcc4 inset, 18px 24px 40px rgba(0,0,0,.45)}
+#book .pages{position:absolute;right:-18px;top:10px;bottom:4px;width:22px;border-radius:0 8px 8px 0;
+  background:repeating-linear-gradient(90deg,#fffaf0 0 3px,#e8dcc6 3px 4px)}
+#teddy{position:absolute;left:435px;top:960px;width:330px;height:330px;transform-origin:30% 70%;
+  clip-path:inset(0 0 52px 0)}
+#teddy img{width:100%;height:100%}
+#toys{position:absolute;left:770px;top:1150px;width:220px;height:260px}
+#toys span{position:absolute;font-size:96px;line-height:1;filter:drop-shadow(0 8px 10px rgba(0,0,0,.35))}
+.shadow{position:absolute;height:40px;border-radius:50%;background:rgba(40,20,5,.35);filter:blur(10px)}
+/* overlays */
+.txt{position:absolute;left:60px;right:60px;text-align:center;color:#fff;font-weight:900;
+  text-shadow:0 0 2px #1d3f8f,0 5px 0 #1d3f8f,0 10px 22px rgba(0,0,0,.5);opacity:0}
+#hook1{top:190px;font-size:104px;line-height:1.02;letter-spacing:-1px}
+#hook1 b{color:#ffcf4a}
+#hook2{top:440px;font-size:62px;color:#fff3d6}
+#cap{top:250px;font-size:72px;line-height:1.1}
+#leo{position:absolute;left:250px;top:560px;width:230px;height:230px;border-radius:50%;
+  border:10px solid #fff;box-shadow:0 0 0 8px #f39a1e,0 18px 34px rgba(0,0,0,.45);overflow:hidden;opacity:0}
+#leo img{width:100%;height:100%}
+#bubble{position:absolute;left:500px;top:590px;background:#fff;color:#1d3f8f;font-weight:900;font-size:50px;
+  padding:22px 34px;border-radius:40px;opacity:0;box-shadow:0 14px 30px rgba(0,0,0,.35)}
+#bubble:before{content:"";position:absolute;left:-26px;top:50%;margin-top:-18px;border:18px solid transparent;border-right:30px solid #fff;border-left:0}
+#lens{position:absolute;font-size:200px;opacity:0;filter:drop-shadow(0 10px 18px rgba(0,0,0,.45))}
+#count{position:absolute;left:50%;top:330px;width:330px;height:330px;margin-left:-165px;border-radius:50%;
+  background:#f39a1e;border:14px solid #fff;color:#fff;font-weight:900;font-size:220px;line-height:300px;text-align:center;
+  box-shadow:0 20px 50px rgba(0,0,0,.45);opacity:0;text-shadow:0 6px 0 #b4600a}
+#dim{position:absolute;inset:0;background:#000;opacity:0}
+.tag{position:absolute;background:#fff;color:#1d3f8f;font-weight:900;font-size:46px;padding:12px 26px;border-radius:30px;
+  box-shadow:0 10px 24px rgba(0,0,0,.4);opacity:0;white-space:nowrap}
+#brand{position:absolute;left:0;right:0;top:92px;text-align:center;color:#fff;font-weight:800;font-size:38px;letter-spacing:2px;
+  text-shadow:0 3px 10px rgba(0,0,0,.6);opacity:.95}
+</style></head><body>
+<div id="stage">
+  <div id="world">
+    <div id="bg"></div><div id="win"></div>
+    <div class="glow" style="left:380px;top:420px;width:340px;height:340px"></div>
+    <div class="shelf" id="shelfL"></div><div class="shelf" id="shelfR"></div>
+    <div id="floor"></div><div id="rug"></div>
+    <div class="shadow" style="left:50px;top:1375px;width:280px"></div>
+    <div class="shadow" style="left:300px;top:1378px;width:420px"></div>
+    <div class="shadow" style="left:770px;top:1378px;width:220px"></div>
+    <svg id="pillow" viewBox="0 0 290 220">
+      <defs><radialGradient id="pg" cx="45%" cy="40%" r="70%"><stop offset="0" stop-color="#ffe9a3"/><stop offset=".6" stop-color="#f7c948"/><stop offset="1" stop-color="#d99a1c"/></radialGradient></defs>
+      <path d="M20 60 Q10 20 50 18 Q145 2 240 18 Q282 22 272 62 Q262 110 272 158 Q282 200 240 204 Q145 218 50 204 Q8 200 18 158 Q28 110 20 60Z" fill="url(#pg)" stroke="#c98a12" stroke-width="4"/>
+      <circle cx="145" cy="110" r="10" fill="#d99a1c"/>
+      <path d="M60 50 Q145 75 230 50 M60 172 Q145 148 230 172" stroke="#e3ab2c" stroke-width="4" fill="none" opacity=".7"/>
+    </svg>
+    <div id="teddy"><img src="teddy_head.png"></div>
+    <div id="book"><div class="pages"></div><div class="cover"></div></div>
+    <div id="toys">
+      <span style="left:0;top:110px">🚂</span>
+      <span style="left:105px;top:105px">🧩</span>
+      <span style="left:45px;top:20px">🪀</span>
+      <span style="left:120px;top:0">🎈</span>
+      <span style="left:60px;top:150px;font-size:80px">🧱</span>
+    </div>
+    <div class="tag" id="tBook" style="left:350px;top:850px">🔵 Book</div>
+    <div class="tag" id="tPillow" style="left:55px;top:1090px">🟡 Pillow</div>
+    <div class="tag" id="tToys" style="left:770px;top:1060px">🟢 Toys</div>
+  </div>
+  <div id="dim"></div>
+  <div id="brand">NADA'S NEST · LEO &amp; TEDDY</div>
+  <div class="txt" id="hook1">CAN YOU FIND <b>TEDDY?</b> 👀</div>
+  <div class="txt" id="hook2">before Leo does?</div>
+  <div class="txt" id="cap"></div>
+  <div id="leo"><img src="leo_face.png"></div>
+  <div id="bubble">Where's Teddy?</div>
+  <div id="lens">🔍</div>
+  <div id="count">5</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease=x=>{x=clamp(x);return x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2};
+const fade=(t,a,b,f=.35)=>clamp((t-a)/f)*clamp((b-t)/f);  // in at a, out at b
+const caps=[
+  [6.0,9.0,"Teddy's hiding<br>somewhere in this room."],
+  [9.0,12.0,"Look closely…<br>something <span style='color:#7fb2ff'>blue</span> is peeking out."],
+  [17.0,19.2,"Did you spot him? 👀"],
+  [19.2,22.2,"Book, pillow or toys?<br><span style='color:#ffcf4a'>Tell us below!</span> 👇"],
+  [22.2,24.2,"Watch again 🔁<br>find Teddy before Leo does!"]
+];
+window.render=function(t){
+  // slow camera drift
+  const z=1+0.06*ease(t/24);
+  $('world').style.transform=`scale(${z}) translateX(${Math.sin(t*0.35)*10}px)`;
+  // hook 0-3.2 (and echo in loop end is via caption)
+  $('hook1').style.opacity=fade(t,-1,3.3);
+  $('hook1').style.transform=`scale(${0.9+0.1*ease(t/0.4)})`;
+  $('hook2').style.opacity=fade(t,0.5,3.3);
+  // Leo 3.2-9
+  const lo=fade(t,3.2,9.0);
+  $('leo').style.opacity=lo; $('bubble').style.opacity=fade(t,3.6,9.0);
+  $('leo').style.transform=`translateY(${(1-ease((t-3.2)/0.5))*-40}px) rotate(${Math.sin(t*3)*4}deg)`;
+  $('bubble').innerHTML = t<6.0 ? "Where's Teddy?" : "Help me look!";
+  // lens sweep 3.6-8.8: pillow -> toys -> above book (never stops on teddy)
+  const lp=clamp((t-3.6)/5.2);
+  $('lens').style.opacity=fade(t,3.6,8.8);
+  const lx=lp<.5? 80+ease(lp*2)*720 : 800-ease((lp-.5)*2)*520;
+  const ly=1050+Math.sin(lp*Math.PI*2)*-80;
+  $('lens').style.left=lx+'px'; $('lens').style.top=ly+'px';
+  // captions
+  let c=null; for(const k of caps){ if(t>=k[0]-0.05&&t<k[1]){c=k;} }
+  $('cap').innerHTML=c?c[2]:''; $('cap').style.opacity=c?fade(t,c[0],c[1],0.3):0;
+  // teddy wiggle 9-12, tiny always
+  const wig = t>9&&t<12 ? Math.sin(t*14)*5 : Math.sin(t*2)*1.2;
+  $('teddy').style.transform=`rotate(${wig}deg)`;
+  // countdown 12-17
+  const inCount=t>=12&&t<17;
+  $('count').style.opacity=inCount?1:0;
+  if(inCount){const n=5-Math.floor(t-12); const f=(t-12)%1;
+    $('count').textContent=n; $('count').style.transform=`scale(${1.25-0.25*ease(f/0.25)})`;}
+  $('dim').style.opacity = inCount?0.12:0;
+  // tags 19.2-22.2
+  ['tBook','tPillow','tToys'].forEach((id,i)=>{
+    const a=19.4+i*0.35; const o=fade(t,a,22.4,0.25);
+    $(id).style.opacity=o; $(id).style.transform=`translateY(${(1-o)*20}px) scale(${0.9+0.1*o})`;});
+};
+render(0);
+</script>
+</body></html>
