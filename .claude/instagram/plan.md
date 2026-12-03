@@ -9,7 +9,7 @@ WED  stories only + engage  (poll follow-up on Tuesday's question)
 THU  8:30pm ET  CAROUSEL  OFFER    Job B caption        - "Which Leo & Teddy book is for tonight?" worry vs friendship
 FRI  8:30pm ET  REEL      OPINION  #2  Negative Command  - "Stop fixing feelings. Name them, like Leo."
 SAT  stories only
-SUN  7:00pm ET  REEL      STORY    #10 If This, Then Watch - "If your kid can't think, watch Leo."
+SUN  8:30pm ET  REEL      STORY    #10 If This, Then Watch - "If your kid can't think, watch Leo."
 
 STORIES  every day, 3 to 5 frames, hands and pages only. Poll Wed, question box Sat.
 
@@ -54,7 +54,7 @@ with a soft English voiceover or text on screen. No faces, no children.
 - **Different from Tuesday:** Tuesday teaches the trick, Sunday tells the story.
   Same book, different job.
 - Script, cards and caption are in `log.md`.
-- Sunday at 7pm because it's the slowest bedtime of the week for many families.
+- Sunday at 8:30pm ET like every other slot (standing rule in `voice.md`).
 
 ### Why there's no PROOF post this week
 A proof post needs something real with a number: a review, a sales figure, a
@@ -88,18 +88,19 @@ opening gets buried. Get the hooks right before you worry about the clock.
 
 ## The engagement round (20 minutes a day, before posting)
 
-`/ig-viral` hasn't run yet, so these are categories, not handles. The plan
-doesn't make up account names. Fill in the handles, or run `/ig-viral` to find
-accounts that are working in this niche, then hand the list to `/ig-comment`.
+Handles come from `/ig-viral` (2026-12-03), details and reasons in `swipe.md`.
+Rotate so each account gets a real comment 2-3 times a week, then hand the
+posts to `/ig-comment` for drafts. Open each profile first and skip anything that
+no longer fits.
 
-- **5 reach:** large accounts parents of kids 3 to 8 already follow: gentle
-  parenting educators, child therapists who post for parents, kids' book
-  reviewers. {{handles}}
-- **3 peers:** other self-published picture book authors around your size,
-  especially on feelings and SEL. {{handles}}
-- **2 buyers:** preschool teachers, kindergarten teachers or school counselors
-  who buy books for a classroom. Comment for weeks before any DM, and never
-  pitch in a comment. {{handles}}
+- **5 reach** (big rooms where US parents of kids 3-8 already are):
+  @raising_calm · @ot.lorena · @lifeaftersped · @dr_stephanie_doig · @bricksandbookmark
+- **3 peers** (near your size, same topic, most likely to notice you back):
+  @headlandbookclub · @thehumanskillslibrary · @littlebookbasketreviews
+- **2 buyers** (teachers and schools; comment for weeks before any DM, never pitch in a comment):
+  @ms.kellys.class101 · @denverwaldorf
+- **Review-copy list** (after 1-2 weeks of comments, DM with the template in `dm.md`):
+  @littlebookbasketreviews · @bricksandbookmark · @headlandbookclub · @bankstiffanybooks · @ahhhdra · @claire_linney
 
 ---
 

@@ -4,6 +4,42 @@
 הסקילים נשענים עליו דרכם. שדות שמסומנים ב-`{{...}}` עדיין לא מולאו. הסקילים לא
 ימציאו אותם, ולכן הם יופיעו בטיוטות כמקום ריק עד שימולאו כאן.
 
+## הנחיות קבועות לכל הסקילים (Standing rules, all skills)
+
+כל סקיל (`ig-reel`, `ig-caption`, `ig-carousel`, `ig-plan`, `ig-story`, `ig-dm`,
+`ig-comment`, `ig-reply`, `ig-viral` ושאר הסקילים) פועל לפי הכללים האלה בכל טיוטה, בלי יוצא מן הכלל.
+
+1. **קהל היעד:** הורים לילדים בגילאי 3–8 בארצות הברית (US audience). כל דוגמה,
+   מצב ביתי ורפרנס תרבותי צריך להתאים לבית אמריקאי: preschool, kindergarten,
+   daycare, Thanksgiving, Halloween, school night.
+2. **שפה:** אנגלית אמריקאית טבעית, בכתיב ובניסוח (American English spelling & phrasing).
+   - mom, not mum · diaper, not nappy · color, favorite, behavior (not colour/favourite/behaviour)
+   - pajamas, not pyjamas · stroller, not pram · cookie, not biscuit · bedtime routine
+   - מדברים כמו הורה אמריקאי שמדבר עם הורה אחר, לא כמו ספר לימוד.
+3. **SEO:** משלבים ביטויים שהורים אמריקאים באמת מחפשים, בשורה הראשונה של הכיתוב
+   (125 התווים הגלויים), בטקסט על המסך ובשדה השם בפרופיל. ביטויי הבסיס:
+   - bedtime routine · bedtime story · big feelings
+   - picture books for ages 3-8 · kids books about feelings · books about emotions for kids
+   - toddler meltdowns · calm down strategies for kids · gentle parenting
+   - social emotional learning · kids anxiety at bedtime · afraid of the dark
+   - read aloud · kindergarten books · preschool books
+   ביטוי אחד או שניים בכל פוסט, בניסוח טבעי. לא לדחוס רשימת מילות מפתח.
+4. **תזמון:** תמיד לפי שעון החוף המזרחי של ארה"ב (ET: EST בחורף, EDT בקיץ).
+   שעת ברירת המחדל לכל פוסט ולכל ריל היא **8:30pm ET**, שעת השיא אחרי השכבה.
+   מציינים את השעה תמיד כ-"8:30pm ET", לא לפי שעון ישראל או UTC. בתזמון דרך
+   vidIQ: 20:30 America/New_York (01:30 UTC למחרת בחורף, 00:30 UTC למחרת בקיץ).
+
+## הדמויות (Character reference)
+
+קובץ רפרנס: `characters/leo-teddy-reference.webp`. זה המראה הקנוני היחיד.
+
+- **Leo:** ילד עם שיער חום מתולתל, ז'קט קולג' (varsity) כחול-לבן וחולצה עם
+  כוכב לכת וכוכבים.
+- **Teddy:** דובי פרוותי בצבע חום-דבש עם פפיון כחול רויאל.
+- **כלל ברזל:** משתמשים רק באיורים המקוריים מהספרים (Canva או Drive). לעולם לא
+  מייצרים, מציירים מחדש או "משפרים" את הדמויות עם AI. אם אין איור מקורי
+  מתאים, עוצרים ומבקשים אותו.
+
 ---
 
 ## מי אנחנו (Who I am)
@@ -19,8 +55,9 @@
   כשהוא כועס, מפחד, מקנא או מתבייש, ולא רק "לגרום לזה להיפסק".
 - **מה אנחנו מוכרים:** ספרי ילדים מאוירים על עולמות הרגש וההתפתחות הרגשית.
   נמכרים באמזון ובחנות האונליין שלנו.
-- **שפת התוכן:** אנגלית, בעיקר. הקהל הוא הקהל הבינלאומי של הספרים באמזון. כל
-  התסריטים, הכיתובים והטקסט על המסך נכתבים באנגלית.
+- **שפת התוכן:** אנגלית אמריקאית. הקהל הוא הורים בארצות הברית שקונים באמזון
+  (ראו "הנחיות קבועות" למעלה). כל התסריטים, הכיתובים והטקסט על המסך נכתבים
+  באנגלית אמריקאית.
 
 ## איך אנחנו נשמעים (What I sound like)
 
