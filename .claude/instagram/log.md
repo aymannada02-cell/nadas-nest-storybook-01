@@ -3,7 +3,7 @@
 | date | format | book | hook formula | first line | status |
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-03 | Reel, 29.6s, voiceover, hands + book only | Leo & Teddy: Where Did Teddy Go? | #3 Nobody Tells You (direct-address variant), 77.8 STRONG | Your worried 4-year-old can't hear "calm down." | script + caption ready, not yet posted |
-| 2026-12-03 | Carousel, 9 slides (Thu Dec 10) | both books | Job B caption | Which book is for tonight? | copy ready, slide 7 needs Rainbow Nest plot line, not yet posted |
+| 2026-12-03 | Carousel, 9 slides (Thu Dec 10) | both books | Job B caption | Which book is for tonight? | copy ready, waiting for approval before building files, not yet posted |
 | 2026-12-03 | Reel, 29.1s (Fri Dec 11) | Leo & Teddy: Where Did Teddy Go? | #2 Negative Command, 83.2 STRONG | Stop fixing feelings. Name them, like Leo. | script + caption ready, not yet posted |
 | 2026-12-03 | Reel, 32.6s (Sun Dec 13) | Leo & Teddy: Where Did Teddy Go? | #10 If This, Then Watch, 81.4 STRONG | If your kid can't think, watch Leo. | script + caption ready, not yet posted |
 
@@ -75,9 +75,9 @@ Job B: the caption carries the hook, because the cover used its six words.
 | 3/9 | | WORRY NIGHTS | *Where Did Teddy Go?* Teddy goes missing, and Leo learns Mom's calm-down trick. |
 | 4/9 | | THE WORRY-BALLOON | A big gray balloon in Leo's tummy. A picture of worry your kid can point to. |
 | 5/9 | | A TRICK TO KEEP | Smell the flower. Blow out the candle. Plus an activity page to practise it. |
-| 6/9 | | FRIENDSHIP NIGHTS | *The Secret of the Rainbow Nest*. For kindness and feeling close to someone. |
-| 7/9 | | INSIDE THE RAINBOW NEST | {{one sentence about the story, plus a spread from the book}} |
-| 8/9 | RECAP | TONIGHT'S PICK | Worried? *Where Did Teddy Go?* Thinking about a friend? *The Secret of the Rainbow Nest*. Ages 3 to 8. |
+| 6/9 | | FRIENDSHIP NIGHTS | *The Secret of the Rainbow Nest*. For kindness, teamwork and making new friends. |
+| 7/9 | | FOLLOW THE RAINBOW TRAIL | Leo and Teddy follow a mysterious rainbow trail to uncover the secret of the Rainbow Nest. |
+| 8/9 | RECAP | TONIGHT'S PICK | Worried? *Where Did Teddy Go?* Making new friends? *The Secret of the Rainbow Nest*. Ages 3 to 8. |
 | 9/9 | CTA | BOTH BOOKS, ONE LINK | Find them at the link in our bio. |
 
 **Alt text (cover):** Two illustrated picture book covers from the Leo & Teddy series side by side under the words "Which book is for tonight?"
@@ -87,9 +87,9 @@ Job B: the caption carries the hook, because the cover used its six words.
 ```
 Some nights it's a worry. Some nights it's about a friend. Here's which Leo & Teddy book to grab.
 
-Where Did Teddy Go? is for worry nights. Teddy goes missing, a gray worry-balloon fills Leo's tummy, and Mom's calm-down trick helps him think again. There's an activity page at the back to practise it.
+Where Did Teddy Go? is for worry nights. Teddy goes missing, a gray worry-balloon fills Leo's tummy, and Mom's calm-down trick helps him think again. There's an activity page inside to practise it.
 
-The Secret of the Rainbow Nest is for friendship nights. It's about kindness and feeling close to someone.
+The Secret of the Rainbow Nest is for friendship nights. Leo and Teddy follow a mysterious rainbow trail to uncover the secret of the Rainbow Nest, and the story is about kindness, teamwork and making new friends.
 
 Both are picture books for ages 3 to 8, and both work as bedtime stories for big feelings. They open a conversation instead of ending one.
 

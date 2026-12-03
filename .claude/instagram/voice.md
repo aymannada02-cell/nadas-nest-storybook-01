@@ -95,7 +95,11 @@
   - **הדמויות:** ליאו, ילד מתולתל במעיל קולג' כחול, הדובי Teddy עם פפיון כחול,
     ואמא.
 - **הספר השני בסדרה:** *The Secret of the Rainbow Nest*, גם הוא מסדרת Leo & Teddy
-  Adventures. לגילאי 3–8, ועוסק בחברות, בטוב לב ובחיבור רגשי.
+  Adventures. לגילאי 3–8, ועוסק בחברות, בטוב לב, בעבודת צוות וביצירת חברויות חדשות.
+  - **העלילה (כפי שמופיעה באמזון):** Leo and his plush bear Teddy discover a
+    mysterious rainbow trail that leads them on a magical adventure to uncover the
+    secret of the Rainbow Nest.
+  - **מתי מתאים:** ערבים של חברות, ילד שמתחיל גן חדש או פוגש חברים חדשים.
 - {{כמה עותקים נמכרו}}
 - {{ביקורת אמיתית מאמזון, עם אישור לצטט}}
 - {{סיפור מהורה שכתב לנו מה קרה אצלם בבית אחרי הקריאה}}

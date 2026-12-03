@@ -35,10 +35,8 @@ with a soft English voiceover or text on screen. No faces, no children.
   *Where Did Teddy Go?* for worry and big feelings, *The Secret of the Rainbow
   Nest* for friendship and kindness.
 - **Slides (draft):** cover "Which book is for tonight?" · Where Did Teddy Go? cover
-  · the worry-balloon spread · Rainbow Nest cover · {{a Rainbow Nest spread, and one
-  line about its story}} · last slide "Both are in our bio".
-- **Needs from you:** a sentence about what happens in *The Secret of the Rainbow
-  Nest*. The plan doesn't make up a plot.
+  · the worry-balloon spread · Rainbow Nest cover · the rainbow trail spread · last
+  slide "Both are in our bio".
 - Copy and caption are in `log.md`. Files get built after you approve the copy.
 
 ### FRI · REEL · OPINION · #2 Negative Command (scored higher than #20)
