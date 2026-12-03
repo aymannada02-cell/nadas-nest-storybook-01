@@ -24,7 +24,7 @@ with a soft English voiceover or text on screen. No faces, no children.
 ## The slots
 
 ### TUE · REEL · TEACH · #3 Nobody Tells You
-- **Angle:** Mom's calm-down trick from *Where Did Teddy Go?*: "smell the flower,
+- **Angle:** Mom's calm-down trick from *Leo and the Lost Teddy Bear*: "smell the flower,
   blow out the candle". One thing a parent can do with their kid tonight.
 - **Status:** script, cards and caption are done and saved in `log.md`. Just shoot
   and post it.
@@ -32,9 +32,9 @@ with a soft English voiceover or text on screen. No faces, no children.
 
 ### THU · CAROUSEL · OFFER · Job B caption
 - **Angle:** the two books in the series, said plainly. Which one fits which night:
-  *Where Did Teddy Go?* for worry and big feelings, *The Secret of the Rainbow
+  *Leo and the Lost Teddy Bear* for worry and big feelings, *The Secret of the Rainbow
   Nest* for friendship and kindness.
-- **Slides (draft):** cover "Which book is for tonight?" · Where Did Teddy Go? cover
+- **Slides (draft):** cover "Which book is for tonight?" · Leo and the Lost Teddy Bear cover
   · the worry-balloon spread · Rainbow Nest cover · the rainbow trail spread · last
   slide "Both are in our bio".
 - Copy and caption are in `log.md`. Files get built after you approve the copy.
@@ -48,7 +48,7 @@ with a soft English voiceover or text on screen. No faces, no children.
 - Script, cards and caption are in `log.md`.
 
 ### SUN · REEL · STORY · #10 If This, Then Watch (#21 scored under 50)
-- **Angle:** a scene from *Where Did Teddy Go?* that costs something. Leo
+- **Angle:** a scene from *Leo and the Lost Teddy Bear* that costs something. Leo
   retraces his steps: the sunny park, the sweet bakery, the cozy library. Open
   mid-sentence on the turn: "...and that's when Leo remembered the bakery."
 - **Different from Tuesday:** Tuesday teaches the trick, Sunday tells the story.

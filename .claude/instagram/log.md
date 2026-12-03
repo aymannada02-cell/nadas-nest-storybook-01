@@ -2,10 +2,10 @@
 
 | date | format | book | hook formula | first line | status |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-03 | Reel, 29.6s, voiceover, hands + book only | Leo & Teddy: Where Did Teddy Go? | #3 Nobody Tells You (direct-address variant), 77.8 STRONG | Your worried 4-year-old can't hear "calm down." | script + caption ready, not yet posted |
+| 2026-12-03 | Reel, 29.6s, voiceover, hands + book only | Leo and the Lost Teddy Bear | #3 Nobody Tells You (direct-address variant), 77.8 STRONG | Your worried 4-year-old can't hear "calm down." | script + caption ready, not yet posted |
 | 2026-12-03 | Carousel, 9 slides (Thu Dec 10) | both books | Job B caption | Which book is for tonight? | posted 2026-12-03 via vidIQ: Instagram https://www.instagram.com/p/DgfPoXsFp6d/ · TikTok delivered (Nada’s Nest | Kids Stories), check it is public |
-| 2026-12-03 | Reel, 29.1s (Fri Dec 11) | Leo & Teddy: Where Did Teddy Go? | #2 Negative Command, 83.2 STRONG | Stop fixing feelings. Name them, like Leo. | script + caption ready, not yet posted |
-| 2026-12-03 | Reel, 32.6s (Sun Dec 13) | Leo & Teddy: Where Did Teddy Go? | #10 If This, Then Watch, 81.4 STRONG | If your kid can't think, watch Leo. | script + caption ready, not yet posted |
+| 2026-12-03 | Reel, 29.1s (Fri Dec 11) | Leo and the Lost Teddy Bear | #2 Negative Command, 83.2 STRONG | Stop fixing feelings. Name them, like Leo. | script + caption ready, not yet posted |
+| 2026-12-03 | Reel, 32.6s (Sun Dec 13) | Leo and the Lost Teddy Bear | #10 If This, Then Watch, 81.4 STRONG | If your kid can't think, watch Leo. | script + caption ready, not yet posted |
 | 2026-12-03 | Reel, ~24s (reach / new audience) | Leo & Teddy (new scene: magic toy room) | #1-style question hook, 80.8 STRONG | Can you find Teddy before Leo does? | posted 2026-12-03: YouTube https://www.youtube.com/watch?v=aFeb0RCjNdw (private), TikTok https://www.tiktok.com/@leo_teddy_world/video/7715096249547918613, Instagram processing |
 
 ---
@@ -48,7 +48,7 @@ No "calm down" needed.
 ```
 Mom's calm-down trick from Leo & Teddy, for the nights a worry won't let go 🌙
 
-In Leo & Teddy: Where Did Teddy Go?, Leo calls it a worry-balloon. Big and gray, right in his tummy.
+In Leo and the Lost Teddy Bear, Leo calls it a worry-balloon. Big and gray, right in his tummy.
 
 Then Teddy goes missing. Mom doesn't say "calm down." She shows him her calm-down trick instead, and the whole thing fits in two lines: smell the flower, blow out the candle.
 
@@ -73,12 +73,12 @@ Job B: the caption carries the hook, because the cover used its six words.
 | --- | --- | --- | --- |
 | 1/9 | COVER | WHICH BOOK IS FOR TONIGHT? | Two Leo & Teddy stories, for two kinds of night. |
 | 2/9 | STAKE | THE RIGHT STORY OPENS THE TALK | The one your kid can't start alone. |
-| 3/9 | | WORRY NIGHTS | *Where Did Teddy Go?* Teddy goes missing, and Leo learns Mom's calm-down trick. |
+| 3/9 | | WORRY NIGHTS | *Leo and the Lost Teddy Bear*: Teddy goes missing, and Leo learns Mom's calm-down trick. |
 | 4/9 | | THE WORRY-BALLOON | A big gray balloon in Leo's tummy. A picture of worry your kid can point to. |
-| 5/9 | | A TRICK TO KEEP | Smell the flower. Blow out the candle. Plus an activity page to practise it. |
+| 5/9 | | A TRICK TO KEEP | Smell the flower. Blow out the candle. Plus an activity page to practice it. |
 | 6/9 | | FRIENDSHIP NIGHTS | *The Secret of the Rainbow Nest*. For kindness, teamwork and making new friends. |
 | 7/9 | | FOLLOW THE RAINBOW TRAIL | Leo and Teddy follow a mysterious rainbow trail to uncover the secret of the Rainbow Nest. |
-| 8/9 | RECAP | TONIGHT'S PICK | Worried? *Where Did Teddy Go?* Making new friends? *The Secret of the Rainbow Nest*. Ages 3 to 8. |
+| 8/9 | RECAP | TONIGHT'S PICK | Worried? *Leo and the Lost Teddy Bear*. Making new friends? *The Secret of the Rainbow Nest*. Ages 3 to 8. |
 | 9/9 | CTA | BOTH BOOKS, ONE LINK | Find them at the link in our bio. |
 
 **Alt text (cover):** Two illustrated picture book covers from the Leo & Teddy series side by side under the words "Which book is for tonight?"
@@ -88,7 +88,7 @@ Job B: the caption carries the hook, because the cover used its six words.
 ```
 Some nights it's a worry. Some nights it's about a friend. Here's which Leo & Teddy book to grab.
 
-Where Did Teddy Go? is for worry nights. Teddy goes missing, a gray worry-balloon fills Leo's tummy, and Mom's calm-down trick helps him think again. There's an activity page inside to practise it.
+Leo and the Lost Teddy Bear is for worry nights. Teddy goes missing, a gray worry-balloon fills Leo's tummy, and Mom's calm-down trick helps him think again. There's an activity page inside to practice it.
 
 The Secret of the Rainbow Nest is for friendship nights. Leo and Teddy follow a mysterious rainbow trail to uncover the secret of the Rainbow Nest, and the story is about kindness, teamwork and making new friends.
 
@@ -134,7 +134,7 @@ Name them. Don't fix them.
 ```
 Big feelings get smaller once they have a name. Leo's worry is a gray balloon in his tummy 🌙
 
-In Leo & Teddy: Where Did Teddy Go?, the feeling gets a shape. Once Leo can point at it, Mom can ask about it.
+In Leo and the Lost Teddy Bear, the feeling gets a shape. Once Leo can point at it, Mom can ask about it.
 
 That's the whole idea. You don't have to make the feeling go away before bed, which is a relief on the nights you're tired too. Name it together. The bedtime routine turns into a real talk, and that's gentle parenting without a script.
 
@@ -185,11 +185,11 @@ Calm first. Then think.
 ```
 When a worried kid loses something, they can't think where to look. Calm comes first.
 
-In Leo & Teddy: Where Did Teddy Go?, Leo loses his best friend and the worry-balloon takes over. Mom's calm-down trick for big feelings comes first: smell the flower, blow out the candle.
+In Leo and the Lost Teddy Bear, Leo loses his best friend and the worry-balloon takes over. Mom's calm-down trick for big feelings comes first: smell the flower, blow out the candle.
 
 Then Leo retraces his steps. The sunny park. The sweet bakery. The cozy library. One place at a time.
 
-It works for lost toys and lost shoes, and it's a good one to practise at bedtime when nothing is lost at all.
+It works for lost toys and lost shoes, and it's a good one to practice at bedtime when nothing is lost at all.
 
 Save this for the next lost teddy.
 
@@ -250,7 +250,7 @@ Where is Teddy? Comment your answer:
 
 ### Video (built 2026-12-03)
 - File: `reel-find-teddy/find-teddy-reel.mp4`, 1080x1920, 30fps, 24.5s, H.264 + AAC. Cover frame: `reel-find-teddy/cover.jpg`.
-- Built from the book art only: Leo and Teddy cut out of the *Where Did Teddy Go?* cover, *The Secret of the Rainbow Nest* as the big book, the cozy-corner cushion (page 20) and the toy box (page 9) cut from the "Leo and the Lost Teddy Bear" pages in Canva. No AI-generated art. The page cutouts come from 393px Canva previews; export pages 9 and 20 at full size to sharpen them.
+- Built from the book art only: Leo and Teddy cut out of the *Leo and the Lost Teddy Bear* cover, *The Secret of the Rainbow Nest* as the big book, the cozy-corner cushion (page 20) and the toy box (page 9) cut from the "Leo and the Lost Teddy Bear" pages in Canva. No AI-generated art. The page cutouts come from 393px Canva previews; export pages 9 and 20 at full size to sharpen them.
 - Teddy hides behind the book: only the blue bow and a sliver of fur show. The answer is never revealed in the video.
 - Text on screen, no voiceover. Audio is a soft music-box pad, ticks on the 5-to-1 countdown and a chime. Swap in a trending sound in the app at low volume if you like.
 - Re-render: `node src/frames.js <dir> 30 24.5` from `src/scene.html`, then ffmpeg (see commit).

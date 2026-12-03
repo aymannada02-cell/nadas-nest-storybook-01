@@ -37,7 +37,7 @@ Shop the books 👇
 - Line 1 says who it's for (parents of kids 3 to 8) and what changes (the kid can
   name the feeling).
 - Line 2 is the plain offer: the series and what's inside. In A, "a calm-down
-  trick inside" is true of *Where Did Teddy Go?*. Check it's true of *The Secret
+  trick inside" is true of *Leo and the Lost Teddy Bear*. Check it's true of *The Secret
   of the Rainbow Nest* too, or use option B.
 - Line 3 is one ask that points straight at the link.
 - Humanizer: 0 artefacts, no slop words. The detector says "too short to judge"

@@ -59,7 +59,7 @@ No "calm down" needed.
 ```
 Mom's calm-down trick from Leo & Teddy, for the nights a worry won't let go 🌙
 
-In Leo & Teddy: Where Did Teddy Go?, Leo calls it a worry-balloon. Big and gray, right in his tummy.
+In Leo and the Lost Teddy Bear, Leo calls it a worry-balloon. Big and gray, right in his tummy.
 
 Then Teddy goes missing. Mom doesn't say "calm down." She shows him her calm-down trick instead, and the whole thing fits in two lines: smell the flower, blow out the candle.
 
@@ -107,7 +107,7 @@ Name them. Don't fix them.
 ```
 Big feelings get smaller once they have a name. Leo's worry is a gray balloon in his tummy 🌙
 
-In Leo & Teddy: Where Did Teddy Go?, the feeling gets a shape. Once Leo can point at it, Mom can ask about it.
+In Leo and the Lost Teddy Bear, the feeling gets a shape. Once Leo can point at it, Mom can ask about it.
 
 That's the whole idea. You don't have to make the feeling go away before bed, which is a relief on the nights you're tired too. Name it together. The bedtime routine turns into a real talk, and that's gentle parenting without a script.
 
@@ -158,11 +158,11 @@ Calm first. Then think.
 ```
 When a worried kid loses something, they can't think where to look. Calm comes first.
 
-In Leo & Teddy: Where Did Teddy Go?, Leo loses his best friend and the worry-balloon takes over. Mom's calm-down trick for big feelings comes first: smell the flower, blow out the candle.
+In Leo and the Lost Teddy Bear, Leo loses his best friend and the worry-balloon takes over. Mom's calm-down trick for big feelings comes first: smell the flower, blow out the candle.
 
 Then Leo retraces his steps. The sunny park. The sweet bakery. The cozy library. One place at a time.
 
-It works for lost toys and lost shoes, and it's a good one to practise at bedtime when nothing is lost at all.
+It works for lost toys and lost shoes, and it's a good one to practice at bedtime when nothing is lost at all.
 
 Save this for the next lost teddy.
 
