@@ -1,0 +1,23 @@
+{"end":"Leo and the Lost Teddy Bear · @nadasnest","shots":[
+{"page":8,"dur":3.0,"cx":0.45,"cy":0.55,"z0":1.0,"z1":1.08,"cards":[
+ {"t":0,"card":"CAN'T THINK? WATCH LEO","sub":"If your kid can't think, watch Leo."}]},
+{"page":10,"dur":5.0,"cx":0.45,"cy":0.55,"z0":1.0,"z1":1.08,"cards":[
+ {"t":3.0,"card":"TEDDY'S GONE","sub":"Teddy's gone. The worry-balloon fills his tummy."},
+ {"t":5.5,"card":"TEDDY'S GONE","sub":"Leo can't think where to look."}]},
+{"page":11,"dur":2.5,"cx":0.5,"cy":0.5,"z0":1.0,"z1":1.05,"cards":[
+ {"t":8.0,"card":"CALM FIRST","sub":"So first, Mom's calm-down trick."}]},
+{"page":12,"dur":3.5,"cx":0.5,"cy":0.45,"z0":1.0,"z1":1.07,"cards":[
+ {"t":10.5,"card":"SMELL. BLOW.","sub":"Smell the flower. Blow out the candle."}]},
+{"page":14,"dur":3.5,"cx":0.5,"cy":0.5,"z0":1.0,"z1":1.06,"cards":[
+ {"t":14.0,"card":"NOW LEO CAN THINK","sub":"Now Leo can think."},
+ {"t":15.7,"card":"3 PLACES","sub":"Where was Teddy today? Leo tries 3 places."}]},
+{"page":16,"dur":3.5,"cx":0.45,"cy":0.55,"z0":1.0,"z1":1.07,"cards":[
+ {"t":17.5,"card":"THE PARK","sub":"First, the sunny park."}]},
+{"page":18,"dur":3.5,"cx":0.55,"cy":0.55,"z0":1.0,"z1":1.07,"cards":[
+ {"t":21.0,"card":"THE BAKERY","sub":"Then Leo checks the sweet bakery."}]},
+{"page":20,"dur":3.5,"cx":0.45,"cy":0.55,"z0":1.0,"z1":1.07,"cards":[
+ {"t":24.5,"card":"THE LIBRARY","sub":"And the cozy library, one step at a time."}]},
+{"page":22,"dur":4.5,"cx":0.5,"cy":0.55,"z0":1.0,"z1":1.06,"end":true,"cards":[
+ {"t":28.0,"card":"SAVE FOR THE NEXT LOST TEDDY","sub":"Save this for the next lost teddy."},
+ {"t":30.2,"card":"CALM FIRST. THEN THINK.","sub":"Calm first. Then think."}]}
+]}

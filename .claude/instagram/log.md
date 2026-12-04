@@ -254,3 +254,9 @@ Where is Teddy? Comment your answer:
 - Teddy hides behind the book: only the blue bow and a sliver of fur show. The answer is never revealed in the video.
 - Text on screen, no voiceover. Audio is a soft music-box pad, ticks on the 5-to-1 countdown and a chime. Swap in a trending sound in the app at low volume if you like.
 - Re-render: `node src/frames.js <dir> 30 24.5` from `src/scene.html`, then ffmpeg (see commit).
+
+### Week of Dec 7 reels (built 2026-12-04)
+- Files: `reels-2026-12-07/tue-dec8-calm-down-trick.mp4` (29.5s), `fri-dec11-name-it.mp4` (28s), `sun-dec13-calm-first.mp4` (32.5s). 1080x1920, 30fps, H.264 + AAC.
+- Built only from the original *Leo and the Lost Teddy Bear* pages (Canva DAHbud7HMyM, full-size export). Each page is shown whole and unaltered, with a gentle zoom; no AI art, characters exactly as in the book.
+- No voiceover: hook card + script line in the top band, soft music-box track. Re-render: `python3 src/render.py src/r1.json <pages_dir> out.mp4` (pages as p01.jpg..p26.jpg).
+- Status: built, waiting for approval. Not posted.

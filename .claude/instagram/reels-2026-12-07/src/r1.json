@@ -1,0 +1,19 @@
+{"end":"Leo and the Lost Teddy Bear · @nadasnest","shots":[
+{"page":10,"dur":6.0,"cx":0.45,"cy":0.55,"z0":1.0,"z1":1.12,"cards":[
+ {"t":0,"card":"CAN'T HEAR \"CALM DOWN\"","sub":"Your worried 4-year-old can't hear \"calm down.\""},
+ {"t":3.0,"card":"TUMMY TOO FULL","sub":"Their tummy's too full."}]},
+{"page":11,"dur":4.0,"cx":0.5,"cy":0.5,"z0":1.0,"z1":1.07,"cards":[
+ {"t":6.0,"card":"THE WORRY-BALLOON","sub":"Leo calls it a worry-balloon."},
+ {"t":8.0,"card":"MOM'S CALM-DOWN TRICK","sub":"Teddy's gone. So Mom tries her calm-down trick."}]},
+{"page":12,"dur":5.0,"cx":0.5,"cy":0.45,"z0":1.0,"z1":1.08,"cards":[
+ {"t":10.0,"card":"SMELL THE FLOWER","sub":"Smell the flower."},
+ {"t":12.5,"card":"BLOW OUT THE CANDLE","sub":"Blow out the candle."}]},
+{"page":13,"dur":3.5,"cx":0.5,"cy":0.5,"z0":1.0,"z1":1.07,"cards":[
+ {"t":15.0,"card":"BALLOON SHRINKS","sub":"Leo smells the flower. Leo blows out the candle."}]},
+{"page":15,"dur":3.0,"cx":0.45,"cy":0.55,"z0":1.0,"z1":1.07,"cards":[
+ {"t":18.5,"card":"BALLOON SHRINKS","sub":"The balloon shrinks, and Leo remembers the park."}]},
+{"page":25,"dur":3.5,"cx":0.55,"cy":0.55,"z0":1.0,"z1":1.07,"cards":[
+ {"t":21.5,"card":"TONIGHT, BEFORE THE STORY","sub":"Tonight, try Mom's calm-down trick before the story."}]},
+{"page":26,"dur":4.5,"cx":0.5,"cy":0.55,"z0":1.0,"z1":1.06,"end":true,"cards":[
+ {"t":25.0,"card":"WHERE DOES WORRY SIT?","sub":"Tell us where worry sits in your kid. No \"calm down\" needed."}]}
+]}
