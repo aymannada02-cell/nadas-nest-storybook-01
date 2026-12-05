@@ -271,3 +271,4 @@ Where is Teddy? Comment your answer:
 - IG: https://www.instagram.com/reel/DgjL30ZChF6/
 - TikTok: https://www.tiktok.com/@leo_teddy_world/video/7715638054614060308
 - YouTube: draft (postId 2ca0d48d…, publicationId 6c924b68…) waiting on daily quota; publish after 08:00 UTC. Mark "Made for kids".
+- 2026-12-05 08:12 UTC: YouTube published: Candy Planet https://www.youtube.com/watch?v=xJI52_qKsm8 (public now); Where is Teddy https://www.youtube.com/watch?v=Rxjs95SvgSw (private, public Mon Dec 7 8:30pm ET). Both need "Made for kids" set in Studio.
