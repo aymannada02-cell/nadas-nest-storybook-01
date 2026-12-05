@@ -259,4 +259,8 @@ Where is Teddy? Comment your answer:
 - Files: `reels-2026-12-07/tue-dec8-calm-down-trick.mp4` (29.5s), `fri-dec11-name-it.mp4` (28s), `sun-dec13-calm-first.mp4` (32.5s). 1080x1920, 30fps, H.264 + AAC.
 - Built only from the original *Leo and the Lost Teddy Bear* pages (Canva DAHbud7HMyM, full-size export). Each page is shown whole and unaltered, with a gentle zoom; no AI art, characters exactly as in the book.
 - No voiceover: hook card + script line in the top band, soft music-box track. Re-render: `python3 src/render.py src/r1.json <pages_dir> out.mp4` (pages as p01.jpg..p26.jpg).
-- Status: built, waiting for approval. Not posted.
+- Status: approved 2026-12-05 and scheduled via vidIQ for 8:30pm ET (01:30 UTC next day) on Instagram, TikTok (public, comments on) and YouTube.
+  - Tue Dec 8: YouTube https://www.youtube.com/watch?v=Ejzwt5Yvw_I (private until publish time) · vidIQ post 8adb4a72
+  - Fri Dec 11: YouTube https://www.youtube.com/watch?v=yvGyyfQcxdo · vidIQ post 062abcb9
+  - Sun Dec 13: YouTube https://www.youtube.com/watch?v=kDuslYe0Rtk · vidIQ post 12db845c
+  - To do in YouTube Studio: set "No, it's not made for kids" on all three (vidIQ can't set it).
