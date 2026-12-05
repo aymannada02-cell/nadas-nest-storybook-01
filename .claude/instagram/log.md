@@ -264,3 +264,4 @@ Where is Teddy? Comment your answer:
   - Fri Dec 11: YouTube https://www.youtube.com/watch?v=yvGyyfQcxdo · vidIQ post 062abcb9
   - Sun Dec 13: YouTube https://www.youtube.com/watch?v=kDuslYe0Rtk · vidIQ post 12db845c
   - To do in YouTube Studio: set "No, it's not made for kids" on all three (vidIQ can't set it).
+  - Moved up on 2026-12-05 (Instagram + TikTok): calm-down trick Fri Dec 4, name it Sat Dec 5, calm first Sun Dec 6, all 8:30pm ET. YouTube copies still keep their original publish times (Dec 8/11/13) unless changed in YouTube Studio.
