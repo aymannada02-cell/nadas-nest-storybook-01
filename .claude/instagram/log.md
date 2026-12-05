@@ -272,3 +272,6 @@ Where is Teddy? Comment your answer:
 - TikTok: https://www.tiktok.com/@leo_teddy_world/video/7715638054614060308
 - YouTube: draft (postId 2ca0d48d…, publicationId 6c924b68…) waiting on daily quota; publish after 08:00 UTC. Mark "Made for kids".
 - 2026-12-05 08:12 UTC: YouTube published: Candy Planet https://www.youtube.com/watch?v=xJI52_qKsm8 (public now); Where is Teddy https://www.youtube.com/watch?v=Rxjs95SvgSw (private, public Mon Dec 7 8:30pm ET). Both need "Made for kids" set in Studio.
+
+## Episode 2 – "Breathe with Leo" (kid-facing, original book pages p10/p12/p13/p25/p26)
+- Scheduled Tue Dec 8, 8:30pm ET (2026-12-09 01:30 UTC) on IG + TikTok; YouTube https://www.youtube.com/watch?v=vFuiRx_Wbb4 (private until then). postId 8caa8c04-223f-490b-8f31-8df5ce19c6f6. Mark Made for kids.
