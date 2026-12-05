@@ -1,0 +1,19 @@
+{"end":"Leo and the Lost Teddy Bear · @nadasnest","shots":[
+{"page":8,"dur":3.5,"cx":0.45,"cy":0.55,"z0":1.0,"z1":1.08,"cards":[
+ {"t":0,"card":"WHERE IS TEDDY?","sub":"Leo came home, and his arms were empty!"}]},
+{"page":9,"dur":3.5,"cx":0.5,"cy":0.55,"z0":1.0,"z1":1.07,"cards":[
+ {"t":3.5,"card":"NOT IN HIS ROOM","sub":"Not under the bed. Not in the toy box."}]},
+{"page":16,"dur":3.5,"cx":0.45,"cy":0.55,"z0":1.0,"z1":1.07,"cards":[
+ {"t":7.0,"card":"THE PARK?","sub":"A red mitten and a yellow leaf... but no Teddy."}]},
+{"page":18,"dur":3.5,"cx":0.55,"cy":0.55,"z0":1.0,"z1":1.07,"cards":[
+ {"t":10.5,"card":"THE BAKERY?","sub":"\"No bears here today. Only buns!\""}]},
+{"page":20,"dur":5.0,"cx":0.45,"cy":0.55,"z0":1.0,"z1":1.1,"cards":[
+ {"t":14.0,"card":"ONE MORE PLACE...","sub":"Where do you think Teddy is?"},
+ {"t":16.0,"card":"GUESS IN 3...","sub":"Where do you think Teddy is?"},
+ {"t":17.0,"card":"GUESS IN 2...","sub":"Where do you think Teddy is?"},
+ {"t":18.0,"card":"GUESS IN 1...","sub":"Where do you think Teddy is?"}]},
+{"page":21,"dur":3.5,"cx":0.5,"cy":0.55,"z0":1.0,"z1":1.1,"cards":[
+ {"t":19.0,"card":"THE LIBRARY!","sub":"Sitting very still on the big soft cushion."}]},
+{"page":22,"dur":4.5,"cx":0.5,"cy":0.55,"z0":1.0,"z1":1.06,"end":true,"cards":[
+ {"t":22.5,"card":"FOUND YOU, TEDDY!","sub":"Did you guess right? Tell us in the comments!"}]}
+]}
